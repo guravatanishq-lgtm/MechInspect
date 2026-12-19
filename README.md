@@ -24,12 +24,3 @@ This public repository is the official source of homework and resources for all 
 5. Open a pull request to your own `main` branch. Send the link privately to the assigned mentors.
 6. Apply any requested corrections to the same branch. Wait for mentor approval before merging.
 7. For future weeks, copy new starter files into your own repository's `main` branch, then create a new week-specific submission branch (for example, `week-02-submission`). Your repository does not automatically receive new assignments.
-
-## Mentor workflow
-
-- Publish each week's instructions and starter notebook under its own folder in this repository.
-- Share the week's folder link and deadline with the student group.
-- Accept invitations to students' private submission repositories.
-- Review the notebook and outputs using the submitted pull request, provide feedback, and record grades privately.
-
-Do not post grades, student identifiers, private solution links, credentials or personal data in this public repository.
