@@ -15,12 +15,6 @@ This repository contains weekly learning resources, coding assignments and proje
 
 This public repository is the official source of homework and resources for all students. Students do not need collaborator access to view or download assignments.
 
-| Role | Access and responsibilities |
-|---|---|
-| Lead mentor | Owns and manages the main repository, circulates assignments and reviews submissions. |
-| Co-mentors | Invited collaborators on the main repository; can manage homework and review submissions they have access to. |
-| Students | Read and download the homework from the public repository. Work and submit in their own private repositories; do not edit the original assignments. |
-
 ## Student submission workflow
 
 1. Create one **private** GitHub repository for your MechInspect submissions. If **Use this template** is available, you may use it to initialize your repository; otherwise create a private repository and upload the original starter files yourself.
